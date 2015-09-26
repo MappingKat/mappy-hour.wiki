@@ -5,14 +5,16 @@
  - Building a web map demo
 
 ### 3. What is a web map?
- - open the Portland Map example and briefly describe what the app does
- - the pieces that make up this web map are: the map, the information overlaid on top of the map that is queriable and interactive, and the styling of the container the map sits in and the elements (buttons, etc.) that are used to interact with the map.
- - **these are the same components for mobile**
-
-### 4. Examples and variety
 Web maps are used all over the internet from journalism to natural resource management.
  - a few slides with examples: NY Times, etc.
 
+### 4. Components of a web map
+- open the Portland Map example and briefly describe what the app does
+ - the pieces that make up this web map are: 
+    - the map, 
+    - the information overlaid on top of the map that is queriable and interactive, 
+    - and the styling of the container the map sits in and the elements (buttons, etc.) that are used to interact with the map.
+ 
 ### 5. History
 Before we break down each component of a web map, let's spend a few minutes going over the history of web maps
  - mapquest, google, api, etc.
