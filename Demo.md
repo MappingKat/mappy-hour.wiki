@@ -69,3 +69,44 @@ FROM
 WHERE
  coworking_count >=1
 ```
+- style map
+ - wizard > choropleth > classify > 7 classes
+- instead of coloring the neighborhoods we want to label them and have the size of the label indicate quantity
+ - cartocss tab
+```
+/** choropleth visualization */
+
+#statistical_neighborhoods_merge_4{
+  text-name:[nbhd_name];
+  text-face-name: 'Lato Bold';
+  text-size: 20;
+  text-allow-overlap: true;
+  text-wrap-width: 50;
+  text-line-spacing: -4;
+  text-fill: #738C79;
+  text-halo-fill: black;
+  text-halo-radius: 2;
+  
+[ total_count <= 113] {
+   text-size: 40;
+}
+[ total_count <= 96] {
+   text-size: 35;
+}
+[ total_count <= 83] {
+   text-size: 30;
+}
+[ total_count <= 52] {
+   text-size: 25;
+}
+[ total_count <= 43] {
+   text-size: 20;
+}
+[ total_count <= 38] {
+   text-size: 18;
+}
+[ total_count <= 34] {
+   text-size: 15;
+}
+}
+```
