@@ -33,10 +33,26 @@ CartoDB is a powerful tool to manage, query, and visualize information. CartoDB 
 2. The next step is to count the number of each feature in each neighborhood we'll do this using SQL.
  - we'll open the neighborhood data table, and in the SQL tray, we'll add the following query:  
 ```
-UPDATE polygon_table SET point_count = (SELECT count(*)
-FROM points_table WHERE ST_Intersects(points_table.the_geom, polygon_table.the_geom))
+UPDATE 
+ polygon_table 
+SET 
+ point_count = (SELECT count(*)
+FROM 
+ points_table 
+WHERE 
+ ST_Intersects(points_table.the_geom, polygon_table.the_geom))
 ```  
  - with this query, we are adding a new column `point_count` to our neighborhood table and then calculating how many intersecting points there are of that feature. that information is then being written to this column.  
  - let's do that for each feature we want to calculate. 
  - once this is done, we'll have the following columns added to our table:  
-  - 
+  - `bcycle_count`
+  - `breweries_count`
+  - `lightrail_count`
+  - `busstop_count`  
+- next, let's add all of these values together and write to a new field `total_count`:  
+```
+UPDATE 
+ mamataakella.statistical_neighborhoods_merge_4
+SET 
+ total_count =(bcycle_count+breweries_count+lightrail_count+busstop_count)
+```
