@@ -158,8 +158,9 @@ neighborhoods:
   </div>
   <div class="cartodb-popup-tip-container"></div>
 </div>
-```
-co-working locations:
+```  
+co-working locations:  
+
 ```
 <div class="cartodb-popup dark v2">
   <a href="#close" class="cartodb-popup-close-button close">x</a>
