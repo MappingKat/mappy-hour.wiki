@@ -125,7 +125,7 @@ WHERE
 }
 ```
 - style pop-ups with HTML 
-neighborhoods: 
+co-working locations: 
 ```
 <div class="cartodb-popup dark v2">
   <a href="#close" class="cartodb-popup-close-button close">x</a>
@@ -140,6 +140,8 @@ neighborhoods:
   </div>
   <div class="cartodb-popup-tip-container"></div>
 </div>
+
+neighborhoods:  
 ```
 <div class="cartodb-popup dark v2">
   <a href="#close" class="cartodb-popup-close-button close">x</a>
@@ -159,20 +161,3 @@ neighborhoods:
   <div class="cartodb-popup-tip-container"></div>
 </div>
 ```  
-co-working locations:  
-
-```
-<div class="cartodb-popup dark v2">
-  <a href="#close" class="cartodb-popup-close-button close">x</a>
-  <div class="cartodb-popup-content-wrapper">
-    <div class="cartodb-popup-content">
-      <h2 style="color:#ECBE13">{{name}}</h2>
-      <h4>address</h4>
-      <p>{{address}}</p>
-      <h4>Website</h4>
-      <p>{{site}}</p>
-    </div>
-  </div>
-  <div class="cartodb-popup-tip-container"></div>
-</div>
-```
