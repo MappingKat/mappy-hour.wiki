@@ -1,2 +1,2 @@
-[[Outline]]
-[[Demo Outline]]
+[[Outline]]  
+[[Demo]]
