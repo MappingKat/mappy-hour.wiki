@@ -48,7 +48,7 @@ WHERE
   - `bcycle_count`
   - `breweries_count`
   - `lightrail_count`
-  - `busstop_count`  
+  - `busstop_count`
 - next, let's add all of these values together and write to a new field `total_count`:
 ```
 UPDATE 
