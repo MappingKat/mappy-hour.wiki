@@ -87,26 +87,26 @@ WHERE
   text-halo-fill: black;
   text-halo-radius: 2;
   
-[ total_count <= 113] {
+ [ total_count <= 113] {
    text-size: 40;
-}
-[ total_count <= 96] {
+ }
+ [ total_count <= 96] {
    text-size: 35;
-}
-[ total_count <= 83] {
+ }
+ [ total_count <= 83] {
    text-size: 30;
-}
-[ total_count <= 52] {
+ }
+ [ total_count <= 52] {
    text-size: 25;
-}
-[ total_count <= 43] {
+ }
+ [ total_count <= 43] {
    text-size: 20;
-}
-[ total_count <= 38] {
+ }
+ [ total_count <= 38] {
    text-size: 18;
-}
-[ total_count <= 34] {
+ }
+ [ total_count <= 34] {
    text-size: 15;
-}
+ }
 }
 ```
