@@ -7,7 +7,11 @@ Final map:
 https://team.cartodb.com/u/mamataakella/viz/a23ea514-624e-11e5-bcfb-0e853d047bba/embed_map
 
 ### Fulcrum 
-
+  * Create co-working form
+  * Show what it looks like on mobile-- collect one point for example
+  * Enable data-share 
+  * Log in to CartoDB and past data-share in upload section
+ 
 ### CartoDB 
 CartoDB is a powerful tool to manage, query, and visualize information. CartoDB leverages the power of PostGIS and SQL in the cloud.  
 - Now that the data that Katrina collected are synced with CartoDB, let's start building the map. 
