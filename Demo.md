@@ -49,10 +49,23 @@ WHERE
   - `breweries_count`
   - `lightrail_count`
   - `busstop_count`
+
 - next, let's add all of these values together and write to a new field `total_count`:
 ```
 UPDATE 
  mamataakella.statistical_neighborhoods_merge_4
 SET 
  total_count =(bcycle_count+breweries_count+lightrail_count+busstop_count)
+```
+- we'll use the values in `total_count` to style the labels on our map
+- go to map view
+ - add the two tables
+- we only want to show neighborhoods on our map that have co-working locations so we'll use the `count` attribute to select only those records
+ - open SQL tray for neighborhoods and add query:
+```
+SELECT * 
+FROM
+ mamataakella.statistical_neighborhoods_merge_4 
+WHERE
+ coworking_count >=1
 ```
