@@ -162,3 +162,6 @@ neighborhoods:
   <div class="cartodb-popup-tip-container"></div>
 </div>
 ```  
+- add title and description
+- map elements
+- share
