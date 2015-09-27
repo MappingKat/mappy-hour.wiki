@@ -110,3 +110,68 @@ WHERE
  }
 }
 ```
+- now let's style the co-working points:
+```
+#co_working{
+  marker-fill-opacity: 0.8;
+  marker-line-color: lighten(#ECBE13,5);
+  marker-line-width: 2;
+  marker-line-opacity: 1;
+  marker-placement: point;
+  marker-type: ellipse;
+  marker-width: 6;
+  marker-fill: #ECBE13;
+  marker-allow-overlap: true;
+}
+```
+- style pop-ups with HTML 
+neighborhoods: 
+```
+<div class="cartodb-popup dark v2">
+  <a href="#close" class="cartodb-popup-close-button close">x</a>
+  <div class="cartodb-popup-content-wrapper">
+    <div class="cartodb-popup-content">
+      <h2 style="color:#ECBE13">{{name}}</h2>
+      <h4>address</h4>
+      <p>{{address}}</p>
+      <h4>Website</h4>
+      <p>{{site}}</p>
+    </div>
+  </div>
+  <div class="cartodb-popup-tip-container"></div>
+</div>
+```
+<div class="cartodb-popup dark v2">
+  <a href="#close" class="cartodb-popup-close-button close">x</a>
+  <div class="cartodb-popup-content-wrapper">
+    <div class="cartodb-popup-content">
+      <h2 style="color: #738C79;">{{nbhd_name}}</h2>
+      <h4>Breweries</h4>
+      <p>{{breweries_count}}</p>
+      <h4>BCycle Staions</h4>
+      <p>{{bcycle_count}}</p>
+      <h4>Bus Stops</h4>
+      <p>{{busstop_count}}</p>
+      <h4>Lightrail Stations</h4>
+      <p>{{lightrail_count}}</p>
+    </div>
+  </div>
+  <div class="cartodb-popup-tip-container"></div>
+</div>
+```
+co-working locations:
+```
+<div class="cartodb-popup dark v2">
+  <a href="#close" class="cartodb-popup-close-button close">x</a>
+  <div class="cartodb-popup-content-wrapper">
+    <div class="cartodb-popup-content">
+      <h2 style="color:#ECBE13">{{name}}</h2>
+      <h4>address</h4>
+      <p>{{address}}</p>
+      <h4>Website</h4>
+      <p>{{site}}</p>
+    </div>
+  </div>
+  <div class="cartodb-popup-tip-container"></div>
+</div>
+```
