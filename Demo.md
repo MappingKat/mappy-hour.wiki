@@ -49,7 +49,7 @@ WHERE
   - `breweries_count`
   - `lightrail_count`
   - `busstop_count`  
-- next, let's add all of these values together and write to a new field `total_count`:  
+- next, let's add all of these values together and write to a new field `total_count`:
 ```
 UPDATE 
  mamataakella.statistical_neighborhoods_merge_4
