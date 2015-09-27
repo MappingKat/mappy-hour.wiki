@@ -35,4 +35,8 @@ CartoDB is a powerful tool to manage, query, and visualize information. CartoDB 
 ```
 UPDATE polygon_table SET point_count = (SELECT count(*)
 FROM points_table WHERE ST_Intersects(points_table.the_geom, polygon_table.the_geom))
-```
+```  
+ - with this query, we are adding a new column `point_count` to our neighborhood table and then calculating how many intersecting points there are of that feature. that information is then being written to this column.  
+ - let's do that for each feature we want to calculate. 
+ - once this is done, we'll have the following columns added to our table:  
+  - 
