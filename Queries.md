@@ -89,3 +89,11 @@ WHERE
 }
 ```
 
+8. Change basemap
+
+9. Pop-up content 
+Color for co-working labels
+` <h2 style="color:#ECBE13">{{name}}</h2>`  
+Color for neighborhood labels  
+`<h2 style="color: #738C79;">{{nbhd_name}}</h2>`
+
