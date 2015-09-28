@@ -26,5 +26,12 @@ SET
  - We'll go the map view of our neighborhood dataset
  - We'll add our co-working layer also
 
-
+5. We only want the neighborhoods displaying on our map that have co-working spaces so we'll add the following query into the SQL tray:
+```
+SELECT * 
+FROM
+ denver_neighborhoods_counts
+WHERE
+ intersect_count >=1
+```
 
