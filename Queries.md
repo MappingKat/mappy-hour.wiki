@@ -23,8 +23,8 @@ SET
 ```
 
 4. Ok! Let's start building the map!  
-- We'll go the map view of our neighborhood dataset
-- We'll add our co-working layer also
+ - We'll go the map view of our neighborhood dataset
+ - We'll add our co-working layer also
 
 
 
