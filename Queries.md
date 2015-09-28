@@ -1,7 +1,6 @@
 ### Spatial Join between Denver Neighborhoods and co-working spaces
 
 ### Add numeric column and count the number of features in each neighborhood
-
 ```
 UPDATE 
  denver_neighborhoods
