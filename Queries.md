@@ -1,6 +1,6 @@
-1. Spatial Join between Denver Neighborhoods and co-working spaces
+### Spatial Join between Denver Neighborhoods and co-working spaces
 
-2. Add numeric column and count the number of features in each neighborhood
+### Add numeric column and count the number of features in each neighborhood
 
 ```
 UPDATE 
@@ -13,7 +13,7 @@ WHERE
  ST_Intersects(busstops.the_geom,denver_neighborhoods.the_geom))
 ```
 
-3. Add a `total_count` field and sum all of the values to one field we'll use this to style our labels
+### Add a `total_count` field and sum all of the values to one field we'll use this to style our labels
 
 ```
 UPDATE 
@@ -22,11 +22,11 @@ SET
  total_count =(bcycle_count+breweries_count+lightrail_count+busstops_count)
 ```
 
-4. Ok! Let's start building the map!  
+### Ok! Let's start building the map!  
  - We'll go the map view of our neighborhood dataset
  - We'll add our co-working layer also
 
-5. We only want the neighborhoods displaying on our map that have co-working spaces so we'll add the following query into the SQL tray:
+### We only want the neighborhoods displaying on our map that have co-working spaces so we'll add the following query into the SQL tray:
 ```
 SELECT * 
 FROM
@@ -35,7 +35,7 @@ WHERE
  intersect_count >=1
 ```
 
-6. Symbolize
+### Symbolize
  - Since we want the size of our labels to reflect the values in our data, we'll use the choropleth option but just to get our classes
  - we'll modify the CartoCSS to label instead of fill the neighborhood polygons:
 ```
@@ -74,7 +74,7 @@ WHERE
 }
 ```
 
-7. Style co-working spaces 
+### Style co-working spaces 
 ```
 #co_working{
   marker-fill-opacity: 0.8;
@@ -89,11 +89,12 @@ WHERE
 }
 ```
 
-8. Change basemap
+### Change basemap
 
-9. Pop-up content 
-Color for co-working labels
+### Pop-up content 
+Color for co-working labels  
 ` <h2 style="color:#ECBE13">{{name}}</h2>`  
-Color for neighborhood labels  
+
+Color for neighborhood labels   
 `<h2 style="color: #738C79;">{{nbhd_name}}</h2>`
 
