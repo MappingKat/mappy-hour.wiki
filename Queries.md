@@ -22,7 +22,7 @@ SET
  total_count =(bcycle_count+breweries_count+lightrail_count+busstops_count)
 ```
 
-4. Ok! Let's start building the map!
+4. Ok! Let's start building the map!  
 - We'll go the map view of our neighborhood dataset
 - We'll add our co-working layer also
 
