@@ -74,3 +74,18 @@ WHERE
 }
 ```
 
+7. Style co-working spaces 
+```
+#co_working{
+  marker-fill-opacity: 0.8;
+  marker-line-color: lighten(#ECBE13,5);
+  marker-line-width: 2;
+  marker-line-opacity: 1;
+  marker-placement: point;
+  marker-type: ellipse;
+  marker-width: 6;
+  marker-fill: #ECBE13;
+  marker-allow-overlap: true;
+}
+```
+
