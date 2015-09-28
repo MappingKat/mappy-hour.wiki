@@ -30,7 +30,7 @@ SET
 ```
 SELECT * 
 FROM
- denver_neighborhoods_counts
+ denver_neighborhoods_with_counts
 WHERE
  intersect_count >=1
 ```
